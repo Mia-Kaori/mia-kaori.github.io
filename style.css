@@ -172,9 +172,10 @@ svg { display: block; }
 .hero h1 {
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(3.75rem, 14vw, 11rem);
+  font-size: clamp(2.75rem, 12vw, 9rem);
   line-height: 0.92;
   letter-spacing: -0.035em;
+  white-space: nowrap;
 }
 .hero h1 em {
   font-style: italic;
@@ -199,17 +200,6 @@ svg { display: block; }
   color: var(--muted);
 }
 .hero-line .prompt { margin-right: 0.6rem; color: var(--accent); }
-.typed { color: var(--text); }
-.caret {
-  display: inline-block;
-  width: 2px;
-  height: 1.15em;
-  margin-left: 3px;
-  vertical-align: text-bottom;
-  background: var(--accent);
-  animation: blink 1s steps(1) infinite;
-}
-@keyframes blink { 50% { opacity: 0; } }
 
 .hero-cta {
   display: flex;
