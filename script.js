@@ -74,39 +74,6 @@ if (!reduceMotion) {
 }
 
 
-const typed = document.querySelector('.typed');
-
-if (typed && !reduceMotion) {
-  const frases = ['desarrollo frontend', 'desarrollo backend', 'bases de datos', 'aplicaciones web'];
-  let f = 0;
-  let i = 0;
-  let borrando = false;
-
-  const escribir = () => {
-    const frase = frases[f];
-    typed.textContent = frase.slice(0, i);
-
-    if (!borrando && i < frase.length) {
-      i++;
-      setTimeout(escribir, 70);
-    } else if (!borrando) {
-      borrando = true;
-      setTimeout(escribir, 1800);
-    } else if (i > 0) {
-      i--;
-      setTimeout(escribir, 35);
-    } else {
-      borrando = false;
-      f = (f + 1) % frases.length;
-      setTimeout(escribir, 350);
-    }
-  };
-
-  typed.textContent = '';
-  setTimeout(escribir, 1200);
-}
-
-
 if (!reduceMotion && 'IntersectionObserver' in window) {
   const elementos = document.querySelectorAll('.section-head, .card, .subject-row, .empty, .page-head > *');
   elementos.forEach(el => el.classList.add('reveal'));
